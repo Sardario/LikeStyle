@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Like Style — Образовательный центр красоты</title>
+  <meta name="description" content="Like Style — обучение маникюру, ресницам, бровям, визажу. Курсы, цены, расписание, запись онлайн." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="topbar" role="banner">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="badge">Акция</span>
+        <span>Курсы: Маникюр + Ламинирование ресниц — <strong>12 000</strong> до конца месяца</span>
+      </div>
+      <div class="topbar__right">
+        <a class="topbar__link" href="#contacts" aria-label="Перейти в контакты">Контакты</a>
+        <span class="sep">•</span>
+        <a class="topbar__link" href="tel:+996700670167" aria-label="Позвонить">+996 700 670 167</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Like Style на главную">
+        <span class="brand__mark" aria-hidden="true">LS</span>
+        <span class="brand__text">
+          <span class="brand__name">Like Style</span>
+          <span class="brand__tag">Образовательный центр красоты</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <button class="nav__toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav__list" id="navList">
+          <li><a class="nav__link" href="#programs">Курсы</a></li>
+          <li><a class="nav__link" href="#services">Услуги</a></li>
+          <li><a class="nav__link" href="#prices">Цены</a></li>
+          <li><a class="nav__link" href="#gallery">Галерея</a></li>
+          <li><a class="nav__link" href="#team">Команда</a></li>
+          <li><a class="nav__link" href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="btn btn--ghost" id="themeToggle" type="button" aria-label="Переключить тему">
+          <span class="icon" aria-hidden="true">☾</span>
+          <span class="hide-sm">Тема</span>
+        </button>
+        <button class="btn btn--primary" id="openEnroll" type="button">
+          Записаться
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1>Станьте мастером красоты — <span class="grad">с нуля и уверенно</span></h1>
+          <p class="lead">
+            Like Style — обучение маникюру, ресницам, бровям, визажу и уходовым процедурам.
+            Практика, модели, материалы на занятиях и сертификат.
+          </p>
+
+          <div class="hero__cta">
+            <button class="btn btn--primary btn--lg" id="openEnroll2" type="button">Записаться на курс</button>
+            <a class="btn btn--soft btn--lg" href="#programs">Смотреть программы</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <div class="stat__num">10+</div>
+              <div class="stat__label">курсов и программ</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">70%</div>
+              <div class="stat__label">практики на занятиях</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">1–4</div>
+              <div class="stat__label">недели обучения</div>
+            </div>
+          </div>
+
+          <div class="hero__trust">
+            <div class="pill">✔ Сертификат</div>
+            <div class="pill">✔ Модели</div>
+            <div class="pill">✔ Поддержка</div>
+            <div class="pill">✔ Портфолио</div>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="glass">
+            <div class="glass__top">
+              <div>
+                <div class="kicker">Ближайший старт</div>
+                <div class="glass__title">Маникюр (база) + дизайн</div>
+              </div>
+              <span class="chip">Набор открыт</span>
+            </div>
+
+            <div class="glass__meta">
+              <div class="meta">
+                <div class="meta__k">Формат</div>
+                <div class="meta__v">Оффлайн / Практика</div>
+              </div>
+              <div class="meta">
+                <div class="meta__k">Длительность</div>
+                <div class="meta__v">10 занятий</div>
+              </div>
+              <div class="meta">
+                <div class="meta__k">Материалы</div>
+                <div class="meta__v">включены</div>
+              </div>
+              <div class="meta">
+                <div class="meta__k">Сертификат</div>
+                <div class="meta__v">да</div>
+              </div>
+            </div>
+
+            <div class="glass__actions">
+              <button class="btn btn--primary w-full" type="button" data-open-enroll>Узнать расписание</button>
+              <a class="btn btn--ghost w-full" href="#prices">Цены и пакеты</a>
+            </div>
+
+            <div class="glass__note">
+              * Можно обучаться индивидуально или в мини-группе.
+            </div>
+          </div>
+
+          <div class="hero__bg-shapes" aria-hidden="true">
+            <span class="shape shape--1"></span>
+            <span class="shape shape--2"></span>
+            <span class="shape shape--3"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Курсы и программы</h2>
+            <p class="muted">Выберите направление — откроются подробности и формат обучения.</p>
+          </div>
+          <div class="section__headActions">
+            <a class="btn btn--soft" href="#contacts">Получить консультацию</a>
+          </div>
+        </div>
+
+        <div class="tabs" data-tabs>
+          <div class="tabs__bar" role="tablist" aria-label="Курсы">
+            <button class="tabs__btn is-active" role="tab" aria-selected="true" data-tab="nails">Маникюр</button>
+            <button class="tabs__btn" role="tab" aria-selected="false" data-tab="lashes">Ресницы</button>
+            <button class="tabs__btn" role="tab" aria-selected="false" data-tab="brows">Брови</button>
+            <button class="tabs__btn" role="tab" aria-selected="false" data-tab="makeup">Визаж</button>
+            <button class="tabs__btn" role="tab" aria-selected="false" data-tab="pro">Повышение</button>
+          </div>
+
+          <div class="tabs__panes">
+            <article class="pane is-active" data-pane="nails" role="tabpanel">
+              <div class="pane__grid">
+                <div class="pane__content">
+                  <h3>Маникюр: база + аппарат + покрытие</h3>
+                  <ul class="checks">
+                    <li>Стерилизация, безопасность, организация рабочего места</li>
+                    <li>Аппаратный/комбинированный маникюр</li>
+                    <li>Выравнивание, покрытие, укрепление</li>
+                    <li>Базовые дизайны, скорость работы</li>
+                    <li>Фото работ и портфолио</li>
+                  </ul>
+                  <div class="pane__cta">
+                    <button class="btn btn--primary" type="button" data-open-enroll data-course="Маникюр (база)">Записаться</button>
+                    <a class="btn btn--ghost" href="#prices">Смотреть цены</a>
+                  </div>
+                </div>
+                <div class="pane__cards">
+                  <div class="infoCard">
+                    <div class="infoCard__title">Длительность</div>
+                    <div class="infoCard__value">8–12 занятий</div>
+                    <div class="infoCard__note">мини-группа или индивидуально</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Материалы</div>
+                    <div class="infoCard__value">включены</div>
+                    <div class="infoCard__note">на время обучения</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Практика</div>
+                    <div class="infoCard__value">модели</div>
+                    <div class="infoCard__note">помогаем с моделями</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="pane" data-pane="lashes" role="tabpanel">
+              <div class="pane__grid">
+                <div class="pane__content">
+                  <h3>Ресницы: ламинирование / наращивание</h3>
+                  <ul class="checks">
+                    <li>Анатомия ресниц, подбор изгиба</li>
+                    <li>Ламинирование: протокол, составы, уход</li>
+                    <li>Наращивание: классика / 2D (по программе)</li>
+                    <li>Работа с клиентом, противопоказания</li>
+                  </ul>
+                  <div class="pane__cta">
+                    <button class="btn btn--primary" type="button" data-open-enroll data-course="Ресницы">Записаться</button>
+                    <a class="btn btn--ghost" href="#prices">Смотреть цены</a>
+                  </div>
+                </div>
+                <div class="pane__cards">
+                  <div class="infoCard">
+                    <div class="infoCard__title">Старт</div>
+                    <div class="infoCard__value">каждую неделю</div>
+                    <div class="infoCard__note">гибкий график</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Сертификат</div>
+                    <div class="infoCard__value">да</div>
+                    <div class="infoCard__note">после аттестации</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Поддержка</div>
+                    <div class="infoCard__value">30 дней</div>
+                    <div class="infoCard__note">чат с куратором</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="pane" data-pane="brows" role="tabpanel">
+              <div class="pane__grid">
+                <div class="pane__content">
+                  <h3>Брови: архитектура + окрашивание</h3>
+                  <ul class="checks">
+                    <li>Форма лица, построение эскиза</li>
+                    <li>Окрашивание: хна/краска, подбор оттенка</li>
+                    <li>Коррекция: пинцет/воск/нить</li>
+                    <li>Сервис, стойкость результата, фото</li>
+                  </ul>
+                  <div class="pane__cta">
+                    <button class="btn btn--primary" type="button" data-open-enroll data-course="Брови">Записаться</button>
+                    <a class="btn btn--ghost" href="#prices">Смотреть цены</a>
+                  </div>
+                </div>
+                <div class="pane__cards">
+                  <div class="infoCard">
+                    <div class="infoCard__title">Формат</div>
+                    <div class="infoCard__value">1–3 дня</div>
+                    <div class="infoCard__note">интенсив</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Портфолио</div>
+                    <div class="infoCard__value">5+ работ</div>
+                    <div class="infoCard__note">до/после</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Инструменты</div>
+                    <div class="infoCard__value">включены</div>
+                    <div class="infoCard__note">на уроках</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="pane" data-pane="makeup" role="tabpanel">
+              <div class="pane__grid">
+                <div class="pane__content">
+                  <h3>Визаж: дневной / вечерний / свадебный</h3>
+                  <ul class="checks">
+                    <li>Подготовка кожи, база, тон</li>
+                    <li>Коррекция, скульптурирование, румяна</li>
+                    <li>Глаза: стрелки, смоки, сияние</li>
+                    <li>Гигиена кистей, стойкость, подбор продуктов</li>
+                  </ul>
+                  <div class="pane__cta">
+                    <button class="btn btn--primary" type="button" data-open-enroll data-course="Визаж">Записаться</button>
+                    <a class="btn btn--ghost" href="#prices">Смотреть цены</a>
+                  </div>
+                </div>
+                <div class="pane__cards">
+                  <div class="infoCard">
+                    <div class="infoCard__title">Уровни</div>
+                    <div class="infoCard__value">Beginner/Pro</div>
+                    <div class="infoCard__note">под ваш запрос</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Съемка</div>
+                    <div class="infoCard__value">мини-контент</div>
+                    <div class="infoCard__note">для соцсетей</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Практика</div>
+                    <div class="infoCard__value">на моделях</div>
+                    <div class="infoCard__note">закрепляем навыки</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="pane" data-pane="pro" role="tabpanel">
+              <div class="pane__grid">
+                <div class="pane__content">
+                  <h3>Повышение квалификации</h3>
+                  <ul class="checks">
+                    <li>Скорость + идеальная архитектура ногтей</li>
+                    <li>Сложные дизайны, френч, градиенты</li>
+                    <li>Коммерческие схемы ресниц, объемы</li>
+                    <li>Продажи услуг, прайс, сервис</li>
+                  </ul>
+                  <div class="pane__cta">
+                    <button class="btn btn--primary" type="button" data-open-enroll data-course="Повышение квалификации">Записаться</button>
+                    <a class="btn btn--ghost" href="#prices">Смотреть цены</a>
+                  </div>
+                </div>
+                <div class="pane__cards">
+                  <div class="infoCard">
+                    <div class="infoCard__title">Формат</div>
+                    <div class="infoCard__value">индивидуально</div>
+                    <div class="infoCard__note">под ваш уровень</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Разбор</div>
+                    <div class="infoCard__value">ошибок</div>
+                    <div class="infoCard__note">+ план роста</div>
+                  </div>
+                  <div class="infoCard">
+                    <div class="infoCard__title">Результат</div>
+                    <div class="infoCard__value">сильное портфолио</div>
+                    <div class="infoCard__note">и уверенность</div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Услуги центра</h2>
+            <p class="muted">Кроме обучения, у нас можно записаться на услуги у мастеров и преподавателей.</p>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="serviceCard">
+            <div class="serviceCard__icon" aria-hidden="true">💅</div>
+            <h3>Маникюр и педикюр</h3>
+            <p class="muted">Комбинированный, аппаратный, покрытие, укрепление, дизайн.</p>
+            <a class="link" href="#contacts">Записаться →</a>
+          </div>
+
+          <div class="serviceCard">
+            <div class="serviceCard__icon" aria-hidden="true">👁️</div>
+            <h3>Ресницы</h3>
+            <p class="muted">Ламинирование, ботокс, наращивание, коррекция и снятие.</p>
+            <a class="link" href="#contacts">Записаться →</a>
+          </div>
+
+          <div class="serviceCard">
+            <div class="serviceCard__icon" aria-hidden="true">🪄</div>
+            <h3>Брови</h3>
+            <p class="muted">Архитектура, окрашивание, коррекция, уход.</p>
+            <a class="link" href="#contacts">Записаться →</a>
+          </div>
+
+          <div class="serviceCard">
+            <div class="serviceCard__icon" aria-hidden="true">💄</div>
+            <h3>Визаж</h3>
+            <p class="muted">Дневной, вечерний, свадебный. Стойкость и аккуратность.</p>
+            <a class="link" href="#contacts">Записаться →</a>
+          </div>
+
+          <div class="serviceCard">
+            <div class="serviceCard__icon" aria-hidden="true">✨</div>
+            <h3>Уход</h3>
+            <p class="muted">Экспресс-процедуры, рекомендации по домашнему уходу.</p>
+            <a class="link" href="#contacts">Записаться →</a>
+          </div>
+
+          <div class="serviceCard">
+            <div class="serviceCard__icon" aria-hidden="true">🎓</div>
+            <h3>Консультация</h3>
+            <p class="muted">Подберём курс, формат, график и путь развития мастера.</p>
+            <button class="btn btn--soft btn--sm" type="button" data-open-enroll data-course="Консультация">Оставить заявку</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="prices">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Цены и пакеты</h2>
+            <p class="muted">Примеры пакетов. Точную стоимость уточняйте (зависит от формата и программы).</p>
+          </div>
+        </div>
+
+        <div class="pricing">
+          <article class="priceCard">
+            <div class="priceCard__top">
+              <h3>Start</h3>
+              <div class="priceCard__price">от 6 000</div>
+              <div class="muted">интенсив 1–2 дня</div>
+            </div>
+            <ul class="checks checks--sm">
+              <li>База + протоколы</li>
+              <li>Практика на 1–2 моделях</li>
+              <li>Чек-листы</li>
+              <li>Сертификат</li>
+            </ul>
+            <button class="btn btn--soft w-full" type="button" data-open-enroll data-course="Пакет Start">Выбрать</button>
+          </article>
+
+          <article class="priceCard priceCard--best">
+            <div class="ribbon">Популярно</div>
+            <div class="priceCard__top">
+              <h3>Pro</h3>
+              <div class="priceCard__price">от 12 000</div>
+              <div class="muted">полный курс 1–4 недели</div>
+            </div>
+            <ul class="checks checks--sm">
+              <li>Материалы на занятиях</li>
+              <li>3–6 моделей</li>
+              <li>Домашние задания</li>
+              <li>Портфолио + фото</li>
+              <li>Поддержка 30 дней</li>
+            </ul>
+            <button class="btn btn--primary w-full" type="button" data-open-enroll data-course="Пакет Pro">Записаться</button>
+          </article>
+
+          <article class="priceCard">
+            <div class="priceCard__top">
+              <h3>VIP</h3>
+              <div class="priceCard__price">от 18 000</div>
+              <div class="muted">индивидуально</div>
+            </div>
+            <ul class="checks checks--sm">
+              <li>Персональная программа</li>
+              <li>Разбор ошибок</li>
+              <li>Скорость + качество</li>
+              <li>План развития мастера</li>
+              <li>Поддержка 60 дней</li>
+            </ul>
+            <button class="btn btn--soft w-full" type="button" data-open-enroll data-course="Пакет VIP">Выбрать</button>
+          </article>
+        </div>
+
+        <div class="noteBox">
+          <div class="noteBox__icon" aria-hidden="true">ℹ️</div>
+          <div class="noteBox__text">
+            Хотите точный прайс по услугам и курсам? Нажмите “Записаться” — мы ответим и подберём формат.
+          </div>
+          <button class="btn btn--ghost" type="button" data-open-enroll data-course="Запрос прайса">Запросить прайс</button>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section section--alt" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Галерея работ</h2>
+            <p class="muted">Нажмите на фото — откроется просмотр.</p>
+          </div>
+        </div>
+
+        <div class="gallery" data-gallery>
+          
+          <button class="gItem" type="button" data-src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1400&q=80" aria-label="Открыть фото 1">
+            <img alt="Работа мастера 1" loading="lazy" src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80">
+          </button>
+          <button class="gItem" type="button" data-src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1400&q=80" aria-label="Открыть фото 2">
+            <img alt="Работа мастера 2" loading="lazy" src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=900&q=80">
+          </button>
+          <button class="gItem" type="button" data-src="https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=1400&q=80" aria-label="Открыть фото 3">
+            <img alt="Работа мастера 3" loading="lazy" src="https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=900&q=80">
+          </button>
+          <button class="gItem" type="button" data-src="https://images.unsplash.com/photo-1526045431048-f857369baa09?auto=format&fit=crop&w=1400&q=80" aria-label="Открыть фото 4">
+            <img alt="Работа мастера 4" loading="lazy" src="https://images.unsplash.com/photo-1526045431048-f857369baa09?auto=format&fit=crop&w=900&q=80">
+          </button>
+          <button class="gItem" type="button" data-src="https://images.unsplash.com/photo-1520975682038-61b26c3d74c6?auto=format&fit=crop&w=1400&q=80" aria-label="Открыть фото 5">
+            <img alt="Работа мастера 5" loading="lazy" src="https://images.unsplash.com/photo-1520975682038-61b26c3d74c6?auto=format&fit=crop&w=900&q=80">
+          </button>
+          <button class="gItem" type="button" data-src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1400&q=80" aria-label="Открыть фото 6">
+            <img alt="Работа мастера 6" loading="lazy" src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=80">
+          </button>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Отзывы студентов</h2>
+            <p class="muted">Можно заменить текст на ваши реальные отзывы.</p>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="quote">
+            <div class="quote__stars" aria-hidden="true">★★★★★</div>
+            <p>Очень много практики. После курса уже взяла первых клиентов, поняла ошибки и как делать быстрее.</p>
+            <div class="quote__who">Айдана • Маникюр</div>
+          </div>
+          <div class="quote">
+            <div class="quote__stars" aria-hidden="true">★★★★★</div>
+            <p>Понравилось, что материалы дают на занятиях. Всё по протоколу, аккуратно, безопасно, понятно.</p>
+            <div class="quote__who">Мээрим • Ресницы</div>
+          </div>
+          <div class="quote">
+            <div class="quote__stars" aria-hidden="true">★★★★★</div>
+            <p>Сделали портфолио и научили правильно общаться с клиентом. Сервис — это реально важно.</p>
+            <div class="quote__who">Кундуз • Брови</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section section--alt" id="team">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Команда</h2>
+            <p class="muted">Замените имена/должности на ваши.</p>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <div class="teamCard">
+            <div class="avatar" aria-hidden="true">LS</div>
+            <div>
+              <h3>Алина С.</h3>
+              <p class="muted">Преподаватель • Маникюр / Педикюр</p>
+              <div class="tags">
+                <span class="tag">Аппарат</span><span class="tag">Дизайн</span><span class="tag">Стерильность</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="teamCard">
+            <div class="avatar" aria-hidden="true">LS</div>
+            <div>
+              <h3>Диана К.</h3>
+              <p class="muted">Преподаватель • Ресницы</p>
+              <div class="tags">
+                <span class="tag">Лами</span><span class="tag">Классика</span><span class="tag">2D</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="teamCard">
+            <div class="avatar" aria-hidden="true">LS</div>
+            <div>
+              <h3>Саида М.</h3>
+              <p class="muted">Преподаватель • Брови / Визаж</p>
+              <div class="tags">
+                <span class="tag">Архитектура</span><span class="tag">Оттенки</span><span class="tag">Свадебный</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>FAQ</h2>
+            <p class="muted">Частые вопросы перед записью.</p>
+          </div>
+        </div>
+
+        <div class="accordion" data-accordion>
+          <details class="acc" open>
+            <summary>Нужен ли опыт?</summary>
+            <div class="acc__body">Нет. Есть курсы “с нуля”. Мы даём базу и много практики.</div>
+          </details>
+          <details class="acc">
+            <summary>Материалы входят в стоимость?</summary>
+            <div class="acc__body">Да, на занятиях материалы предоставляем (по выбранному пакету).</div>
+          </details>
+          <details class="acc">
+            <summary>Сколько человек в группе?</summary>
+            <div class="acc__body">Обычно мини-группа 3–6 человек, либо индивидуально.</div>
+          </details>
+          <details class="acc">
+            <summary>Будет сертификат?</summary>
+            <div class="acc__body">Да, после прохождения программы и практической аттестации.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="section section--alt" id="contacts">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <h2>Контакты</h2>
+            <p class="muted">Оставьте заявку — мы ответим и подберём курс/услугу.</p>
+          </div>
+        </div>
+
+        <div class="contactGrid">
+          <div class="contactCard">
+            <h3>Свяжитесь с нами</h3>
+            <div class="contactRow">
+              <div class="contactRow__k">Телефон / WhatsApp</div>
+              <a class="contactRow__v" href="tel:+996700670167">+996 700 670 167</a>
+            </div>
+            <div class="contactRow">
+              <div class="contactRow__k">Instagram</div>
+              <a class="contactRow__v" href="#" target="_blank" rel="noopener">your_instagram</a>
+            </div>
+            <div class="contactRow">
+              <div class="contactRow__k">Адрес</div>
+              <div class="contactRow__v">Кыргызстан, г. Чолпон-Ата (укажите точный адрес)</div>
+            </div>
+
+            <div class="mapStub" role="img" aria-label="Заглушка карты">
+              <div class="mapStub__badge">Карта</div>
+              <div class="mapStub__text">Замените блок на Google/Яндекс карту (iframe).</div>
+            </div>
+          </div>
+
+          <form class="form" id="leadForm">
+            <h3>Заявка онлайн</h3>
+            <div class="form__row">
+              <label class="field">
+                <span>Имя</span>
+                <input name="name" type="text" placeholder="Как к вам обращаться?" required minlength="2" />
+              </label>
+              <label class="field">
+                <span>Телефон</span>
+                <input name="phone" type="tel" placeholder="+996 ___ ___ ___" required />
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Что вас интересует?</span>
+              <select name="topic" required>
+                <option value="" selected disabled>Выберите</option>
+                <option>Курс: Маникюр</option>
+                <option>Курс: Ресницы</option>
+                <option>Курс: Брови</option>
+                <option>Курс: Визаж</option>
+                <option>Повышение квалификации</option>
+                <option>Услуга (как клиент)</option>
+                <option>Другое</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Комментарий</span>
+              <textarea name="message" rows="4" placeholder="Например: удобное время, уровень, вопросы"></textarea>
+            </label>
+
+            <div class="form__actions">
+              <button class="btn btn--primary" type="submit">Отправить</button>
+              <p class="muted small">
+                Нажимая “Отправить”, вы соглашаетесь на обработку данных для связи.
+              </p>
+            </div>
+
+            <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+   
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true">LS</span>
+            <span class="brand__text">
+              <span class="brand__name">Like Style</span>
+              <span class="brand__tag">Образовательный центр красоты</span>
+            </span>
+          </div>
+          <p class="muted small">© <span id="year"></span> Like Style. Все права защищены.</p>
+        </div>
+
+        <div class="footer__right">
+          <a class="link" href="#programs">Курсы</a>
+          <a class="link" href="#services">Услуги</a>
+          <a class="link" href="#prices">Цены</a>
+          <a class="link" href="#contacts">Контакты</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Запись">
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__panel" role="document">
+      <div class="modal__head">
+        <div>
+          <div class="kicker">Запись</div>
+          <h3 class="modal__title">Оставьте заявку</h3>
+        </div>
+        <button class="iconBtn" type="button" aria-label="Закрыть" data-close>✕</button>
+      </div>
+
+      <form class="modal__form" id="enrollForm">
+        <label class="field">
+          <span>Курс / услуга</span>
+          <input name="course" id="courseInput" type="text" placeholder="Например: Маникюр (база)" required />
+        </label>
+
+        <div class="form__row">
+          <label class="field">
+            <span>Имя</span>
+            <input name="name" type="text" required minlength="2" placeholder="Имя" />
+          </label>
+          <label class="field">
+            <span>Телефон</span>
+            <input name="phone" type="tel" required placeholder="+996 ___ ___ ___" />
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Удобное время</span>
+          <input name="time" type="text" placeholder="Например: после 18:00" />
+        </label>
+
+        <label class="field">
+          <span>Комментарий</span>
+          <textarea name="message" rows="3" placeholder="Вопросы / уровень / пожелания"></textarea>
+        </label>
+
+        <div class="modal__actions">
+          <button class="btn btn--primary" type="submit">Отправить</button>
+          <button class="btn btn--ghost" type="button" data-close>Отмена</button>
+        </div>
+
+        <p class="muted small">
+          После отправки мы свяжемся с вами по телефону/WhatsApp.
+        </p>
+
+        <div class="toast" id="toast2" aria-live="polite" aria-atomic="true"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox__overlay" data-lightbox-close></div>
+    <figure class="lightbox__figure" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+      <button class="iconBtn lightbox__close" type="button" aria-label="Закрыть" data-lightbox-close>✕</button>
+      <img id="lightboxImg" alt="Фото" />
+      <figcaption class="muted small">Нажмите ESC чтобы закрыть</figcaption>
+    </figure>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
